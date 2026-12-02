@@ -206,16 +206,6 @@ erDiagram
 
 ---
 
-<!-- @slide Data model rules -->
-# Data model rules
-
-- Use UTC `DATETIME2(0)` timestamps and `DECIMAL` for energy and monetary values.
-- Use `ON DELETE NO ACTION` for historical records.
-- Enforce vehicle ownership in reservations and sessions with a composite foreign key.
-- Use a reservation-overlap trigger: a standard CHECK constraint cannot compare separate rows.
-
----
-
 <!-- @slide Synthetic data profiles -->
 # Synthetic data generation
 
