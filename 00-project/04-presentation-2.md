@@ -278,25 +278,6 @@ The final set may change during development while retaining the required query c
 
 ---
 
-<!-- @slide Performance experiment design -->
-# Performance experiment design
-
-Keep the system under test (`ev_charging`) separate from the results database (`ev_perf`).
-
-**Baseline:** schema constraints and primary/unique keys, with no additional performance indexes. Restore the same baseline and update statistics consistently between experiments.
-
-Compare:
-
-- Simple indexes; composite/covering indexes; filtered indexes.
-- Query rewrites without experimental index sets.
-- The best combined index and rewrite candidates.
-- Optional nonclustered columnstore experiment.
-
-Consider index storage and write overhead as well as read performance.
-
----
-
-
 <!-- @slide AI evaluation and safeguards -->
 # AI evaluation and safeguards
 
